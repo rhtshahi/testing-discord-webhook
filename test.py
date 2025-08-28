@@ -1,7 +1,7 @@
 WEBHOOK_URL = "URL"
 
 data = {
-    "content": "This is a test message to check Discord Webhook!!!"
+    "content": "This is a test message to check Discord Webhook!"
 }
 
 response = requests.post(WEBHOOK_URL, json=data)
